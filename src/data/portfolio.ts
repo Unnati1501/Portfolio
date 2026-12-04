@@ -21,10 +21,10 @@ export const profile = {
   location: 'Kanpur, Uttar Pradesh',
   phone: '+91 6306651943',
   email: 'unnati4743@gmail.com',
-  /** Add your exact LinkedIn and GitHub profile URLs below when ready. */
+  /** Add your exact LinkedIn URL below when ready. */
   links: {
     linkedin: '',
-    github: '',
+    github: 'https://github.com/Unnati1501',
   },
   /** Drop a PDF in public/assets/ and set '/assets/Unnati_Saxena_Resume.pdf' to embed it directly. */
   resumePdf: '',
